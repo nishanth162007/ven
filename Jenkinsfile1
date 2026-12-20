@@ -18,7 +18,7 @@ pipeline {
                 )
 
                 git branch: 'main',
-                    url: 'https://github.com/Naveen04jan/ven.git',
+                    url: 'https://github.com/nishanth162007/ven.git',
                     credentialsId: 'Github-Token'
 
                 echo 'Source code downloaded successfully'
